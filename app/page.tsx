@@ -43,6 +43,15 @@ export default function Home() {
 <nav className="bg-black text-white p-4 mb-4 rounded">
   Git Practice Navbar
 </nav>
+
+<input
+  type="text"
+  placeholder="Search products..."
+  className="border p-2 rounded w-full mb-5"
+/>
+<p className="mb-4">
+  Total Products: {products.length}
+</p>
           </div>
         ))}
       </div>
