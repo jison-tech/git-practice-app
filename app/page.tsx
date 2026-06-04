@@ -40,6 +40,9 @@ export default function Home() {
             <button className="mt-3 bg-green-600 text-white px-4 py-2 rounded">
   Buy Now
 </button>
+<nav className="bg-black text-white p-4 mb-4 rounded">
+  Git Practice Navbar
+</nav>
           </div>
         ))}
       </div>
