@@ -44,11 +44,22 @@ export default function Home() {
   Git Practice Navbar
 </nav>
 
+<<<<<<< HEAD
 <select className="border p-2 rounded">
   <option>All</option>
   <option>Mobiles</option>
   <option>Laptops</option>
 </select>
+=======
+<input
+  type="text"
+  placeholder="Search products..."
+  className="border p-2 rounded w-full mb-5"
+/>
+<p className="mb-4">
+  Total Products: {products.length}
+</p>
+>>>>>>> origin/feature-search
           </div>
         ))}
       </div>
