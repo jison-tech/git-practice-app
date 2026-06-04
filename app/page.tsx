@@ -43,6 +43,12 @@ export default function Home() {
 <nav className="bg-black text-white p-4 mb-4 rounded">
   Git Practice Navbar
 </nav>
+
+<select className="border p-2 rounded">
+  <option>All</option>
+  <option>Mobiles</option>
+  <option>Laptops</option>
+</select>
           </div>
         ))}
       </div>
